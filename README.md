@@ -1,6 +1,6 @@
 # AION — Time Travel Escape Room
 
-**Course:** CS 498 - Intro to Extended Reality
+**Course:** CS 417 - Intro to Extended Reality
 
 **Team:** 17
 
